@@ -1,7 +1,7 @@
 {
   "username": "Alver-Lin",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-04T06:03:59.583Z",
+  "generatedAt": "2026-12-04T15:00:33.064Z",
   "from": "2026-11-15",
   "to": "2026-12-04",
   "scope": "Public owned repositories, default branches, commit-author login filter; deduplicated SHA; grouped by committer date",
@@ -14,7 +14,8 @@
     "Alver-Lin/Evalkit",
     "Alver-Lin/Fast_LELTS",
     "Alver-Lin/Parrot",
-    "Alver-Lin/seeUtoken"
+    "Alver-Lin/seeUtoken",
+    "Alver-Lin/WowCursor"
   ],
   "daily": [
     {
@@ -95,8 +96,8 @@
     },
     {
       "date": "2026-12-04",
-      "commits": 0
+      "commits": 8
     }
   ],
-  "total": 58
+  "total": 66
 }
