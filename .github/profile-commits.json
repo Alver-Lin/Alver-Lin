@@ -1,9 +1,9 @@
 {
   "username": "Alver-Lin",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-03T05:12:58.447Z",
-  "from": "2026-11-14",
-  "to": "2026-12-03",
+  "generatedAt": "2026-12-04T06:03:59.583Z",
+  "from": "2026-11-15",
+  "to": "2026-12-04",
   "scope": "Public owned repositories, default branches, commit-author login filter; deduplicated SHA; grouped by committer date",
   "repositories": [
     "Alver-Lin/AgenttestGuide",
@@ -17,10 +17,6 @@
     "Alver-Lin/seeUtoken"
   ],
   "daily": [
-    {
-      "date": "2026-11-14",
-      "commits": 4
-    },
     {
       "date": "2026-11-15",
       "commits": 0
@@ -96,7 +92,11 @@
     {
       "date": "2026-12-03",
       "commits": 0
+    },
+    {
+      "date": "2026-12-04",
+      "commits": 0
     }
   ],
-  "total": 62
+  "total": 58
 }
