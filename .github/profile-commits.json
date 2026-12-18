@@ -1,9 +1,9 @@
 {
   "username": "Alver-Lin",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-18T15:50:32.912Z",
-  "from": "2026-11-29",
-  "to": "2026-12-18",
+  "generatedAt": "2026-12-18T20:36:06.843Z",
+  "from": "2026-11-30",
+  "to": "2026-12-19",
   "scope": "Public owned repositories, default branches, commit-author login filter; deduplicated SHA; grouped by committer date",
   "repositories": [
     "Alver-Lin/AgenttestGuide",
@@ -18,10 +18,6 @@
     "Alver-Lin/WowCursor"
   ],
   "daily": [
-    {
-      "date": "2026-11-29",
-      "commits": 0
-    },
     {
       "date": "2026-11-30",
       "commits": 1
@@ -96,6 +92,10 @@
     },
     {
       "date": "2026-12-18",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-19",
       "commits": 0
     }
   ],
